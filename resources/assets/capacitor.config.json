@@ -1,0 +1,20 @@
+{
+	"appId": "com.cerebrarn.app",
+	"appName": "Cerebra RN",
+	"webDir": "www",
+	"server": {
+		"androidScheme": "https"
+	},
+	"plugins": {
+		"PrivacyScreen": {
+			"enable": true
+		},
+		"PushNotifications": {
+			"presentationOptions": [
+				"badge",
+				"sound",
+				"alert"
+			]
+		}
+	}
+}
